@@ -2,6 +2,14 @@
   "schemaVersion": 1,
   "schedules": [
     {
+      "year": 2027,
+      "revision": 1,
+      "path": "data/repo/groups-2027.json",
+      "sha256": "0b354469bb7336311e0387d98fa0bf99fdf6ed1fefbf2ed713a424641c5aba39",
+      "pdfPath": "data/repo/groups-2027.pdf",
+      "pdfSha256": "bf5eb7bdd6b3509342a03783b73ae5e0b502431d1ed021df19c13991ecbb72ed"
+    },
+    {
       "year": 2026,
       "revision": 1,
       "path": "data/repo/groups-2026.json",
